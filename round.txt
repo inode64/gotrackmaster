@@ -1,0 +1,4 @@
+https://hikingguy.com/how-to-hike/what-is-a-gpx-file/
+https://gis.stackexchange.com/questions/8650/measuring-accuracy-of-latitude-and-longitude
+https://blis.com/precision-matters-critical-importance-decimal-places-five-lowest-go/
+https://en.wikipedia.org/wiki/Decimal_degrees
